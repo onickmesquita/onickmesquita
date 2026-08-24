@@ -16,7 +16,7 @@
 ### 🧭 Sobre mim
 
 - 💻 Desenvolvedor Full Stack formado em **Análise e Desenvolvimento de Sistemas** (IBMR)
-- 🏛️ Construí, no **Proderj**, módulos do sistema do Novo Depósito Público do Estado do RJ (PHP/CodeIgniter + React)
+- 🏛️ Construí, no **Proderj**, módulos do sistema do Novo Depósito Público do Estado do RJ (PHP/CodeIgniter + React/Vite)
 - 🌐 Também desenvolvi o novo site institucional do **Hemorio** em Drupal
 - 🔒 Atualmente em transição para **DevSecOps** — aprofundando CI/CD, Infraestrutura como Código e Segurança de Aplicações
 - 🐍 Evoluindo em **Python** aplicado a automação e segurança
@@ -83,9 +83,10 @@
 
 ### 📌 Projetos em destaque
 
-- 🏛️ **novo-deposito-publico (SGDP)** — Módulos do sistema estadual (PHP/CodeIgniter + React), arquitetura em camadas
-- 🐍 **Calculadora** — Aplicação usada para estudo
-- 🌐 **hemorio-institucional** — Site institucional em Drupal
+- 🏛️ **novo-deposito-publico (SGDP)** — Módulos do sistema estadual (PHP/CodeIgniter + React/Vite), arquitetura em camadas.
+- 🏛️ **sistema-solicitacoes-publico** — Exemplo dos Módulos do sistema estadual (PHP/CodeIgniter + React/Vite), arquitetura em camadas.
+- 🐍 **Calculadora** — Aplicação usada para estudo.
+- 🌐 **hemorio-institucional** — Site institucional em Drupal.
 
 ---
 
