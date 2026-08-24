@@ -84,7 +84,7 @@
 ### 📌 Projetos em destaque
 
 - 🏛️ **novo-deposito-publico (SGDP)** — Módulos do sistema estadual (PHP/CodeIgniter + React), arquitetura em camadas
-- 🐍 **[Calculadora]** — Aplicação usada para estudo
+- 🐍 **Calculadora** — Aplicação usada para estudo
 - 🌐 **hemorio-institucional** — Site institucional em Drupal
 
 ---
