@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Nicholas 👋</h1>
 
-<h3 align="center">Desenvolvedor Full Stack Júnior | PHP · React · Python | Em transição para DevSecOps 🔐</h3>
+<h3 align="center">Desenvolvedor Full Stack Júnior | PHP (Laravel) · TypeScript (React) · DBA | Cultura DevOps / DevSecOps 🔐</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nicholas-mesquita-bba243308/">
