@@ -20,7 +20,7 @@
 - 🌐 Também desenvolvi o novo site institucional do **Hemorio** em Drupal
 - 🔒 Cultura **DevOps** & **DevSecOps** — CI/CD, Infraestrutura como Código e Segurança de Aplicações
 - 🐍 Evoluindo em **Python** aplicado a automação e segurança
-- 🗣️ Inglês avançado (CENA, 540h)
+- 🗣️ Inglês avançado Certificado (CENA, 540h)
 - ⚡ Fun fact: comecei como motorista antes de virar dev — troquei rota de GPS por pipeline de deploy 😄
 
 ---
